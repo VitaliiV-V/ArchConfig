@@ -3,7 +3,7 @@
 .notification-row,
 .notification-background {
     background-color: rgba(0, 0, 0, 0.5);
-
+    font-family: Lexend, "JetBrainsMono NFP";
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
 

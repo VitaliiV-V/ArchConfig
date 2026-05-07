@@ -1,11 +1,11 @@
 * {
-    font:   "Montserrat 12";
-
+	font: "JetBrainsMono NFP";
+	
     bg0:    #00000080;
     bg1:    #7E7E7E10;
     bg2:    #FFFFFFAA;
 
-    fg0:    #DEDEDE;
+    fg0:    #FFFFFF;
     fg1:    #FFFFFF;
     fg2:    #00000080;
 
