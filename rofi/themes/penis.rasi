@@ -2,7 +2,7 @@
 	font: "Montserrat 12";
 	
     bg0:    #00000080;
-    bg1:    #7E7E7E10;
+    bg1:    #7E7E7E00;
     bg2:    #FFFFFFAA;
 
     fg0:    #FFFFFF;
