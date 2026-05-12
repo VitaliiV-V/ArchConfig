@@ -1,0 +1,35 @@
+#################
+### VARIABLES ###
+#################
+source = /home/master/.config/hypr/variables.conf
+
+##############
+###MONITORS###
+##############
+source = /home/master/.config/hypr/monitors.conf
+
+#################
+### AUTOSTART ###
+#################
+source = /home/master/.config/hypr/autostart.conf
+
+###################
+### APPEARANCE ###
+###################
+source = /home/master/.config/hypr/appearance.conf
+source = /home/master/.config/hypr/animations.conf
+
+###################
+### WINDOWRULES ###
+###################
+source = /home/master/.config/hypr/windowrules.conf
+
+#############
+### INPUT ###
+#############
+source = /home/master/.config/hypr/input.conf
+
+#################
+### KEYBINDS  ###
+#################
+source = /home/master/.config/hypr/keybinds.conf
