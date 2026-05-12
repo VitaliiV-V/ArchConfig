@@ -165,7 +165,7 @@
     //"tooltip-format": "{capacity}%, about {time} left",
     //"format-icons": ["", "", "", ""]
     "format": "{icon}{capacity}%",
-    "format-full": "{icon}{capacity}%",
+    "format-full": "{icon}",
     "format-plugged": "<span font='Font Awesome 5 Free'>\uf0e7</span> ",
     "format-alt": "{icon}",
     "tooltip-format": "{capacity}%",
