@@ -1,0 +1,10 @@
+#!/bin/bash
+
+tworkspaces=($(hyprctl workspaces | grep -oP 'ID \d+ \(\K\d+'))
+
+mex=1
+while [[ " ${workspaces[@]} " =~ " ${mex} " ]]; do
+    mex=$((mex + 1))
+done
+
+hyprctl eval "hl.dsp.focus({ workspace = 4})"
