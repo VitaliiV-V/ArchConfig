@@ -15,8 +15,14 @@ window#waybar {
   border-radius: 0px;
   /* padding: 0.5rem 0.65rem; */
   /* margin: 0.4rem 0.25rem; */
-  background-color: rgba(0, 0, 0, 0.5);
+  background-color: rgba(0, 0, 0, 0.2);
 }
+
+/*#datatime {
+  background-color: rgba(0, 0, 0, 1.0);
+  border-radius: 0 0 12px 12px;
+  padding: 0 10px;
+}*/
 
 #workspaces button {
   padding: 0.0rem 0.65rem;

@@ -16,12 +16,13 @@
   /*"modules-left": ["custom/arch"],*/
   "modules-center": [
 //    "hyprland/window",
-    "clock",
-    "clock#simpleclock",
+    "group/datatime"
+//    "clock",
+//    "clock#simpleclock",
   ],
   "wlr/taskbar": {
     "format": "{icon}"
-  },
+  },  
   "modules-right": [
 //    "cpu",
 //    "memory",
@@ -102,7 +103,7 @@
   "clock#simpleclock": {
     "tooltip": false,
     //"format": "{:%H:%M}",
-    "format": "{:%H:%M} ",
+    "format": "{:%H:%M}",
   },
   "clock": {
     "format": "{:L%d.%m.%Y}",
@@ -190,6 +191,13 @@
     "on-click": "sleep 0.1 && swaync-client -t -sw",
     "return-type": "json",
     "tooltip": false,
+  },
+  "group/datatime": {
+    "orientation": "horizontal",
+    "modules": [
+      "clock",
+      "clock#simpleclock",
+    ]
   },
   "hyprland/language": {
     "format": "{}",
