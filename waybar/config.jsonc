@@ -74,6 +74,7 @@
     "exec": "spotifatius monitor",
   },
   "mpris": {
+    "max-length" : 25,
     "player": "spotify",
     "dynamic-order": ["artist", "title"],
     "format": "{player_icon} {dynamic}",
