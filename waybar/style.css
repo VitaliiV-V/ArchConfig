@@ -63,7 +63,6 @@ window#waybar {
 #memory,
 #timedate,
 #window,
-#pulseaudio,
 #custom-telegram,
 #language,
 #mpris {
@@ -77,10 +76,20 @@ window#waybar {
 }
 
 #mpris.playing {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background-color: rgba(40, 40, 40, 0.5);
   color: #ffffff;
 }
 
 #mpris.paused {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  background-color: rgba(40, 40, 40, 0.5);
   color: #ffffff;
 }
 
@@ -134,7 +143,7 @@ window#waybar.empty #window {
 }
 
 #pulseaudio.muted {
-  background-color : rgba(255, 255, 255, 0.1);
+  /*background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #custom-logo {

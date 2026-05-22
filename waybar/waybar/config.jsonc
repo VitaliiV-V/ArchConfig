@@ -1,0 +1,199 @@
+{
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "layer": "bottom",
+  "position": "top",
+  "height": 10,
+  "spacing": 2,
+  "exclusive": true,
+  "gtk-layer-shell": true,
+  "passthrough": false,
+  "fixed-center": true,
+  /*"modules-left": ["custom/arch", "hyprland/workspaces", "mpris"],*/
+  "modules-left": ["custom/arch", "mpris"],
+  /*"modules-left": ["custom/arch"],*/
+  "modules-center": [
+//    "hyprland/window",
+    "clock",
+    "clock#simpleclock",
+  ],
+  "wlr/taskbar": {
+    "format": "{icon}"
+  },
+  "modules-right": [
+//    "cpu",
+//    "memory",
+    "hyprland/language",
+    "battery",
+    "network",
+    "pulseaudio",
+    "custom/notification",
+//    "tray",
+//    "group/hardware",
+//    "group/timedate"
+//    "clock",
+//    "clock#simpleclock"
+    "custom/telegram",
+    "custom/power"    
+  ],
+  "custom/telegram": {
+    "format": " ",
+    "interval": 5,
+    "on-click": "Telegram",
+    "tooltip": false
+  },
+  "custom/arch": {
+    "format": "  ",
+    "tooltip": false,
+    "on-click": "rofi -show drun -show-icons -theme ~/.config/rofi/themes/theme.rasi" 
+  },
+  "network": {
+    "tooltip": false,
+    "format-wifi": " ",
+    "format-ethernet": "󰈀 ",
+    "format-disconnected": "󰈂",
+    "interval": 5,
+    "on-click": "networkmanager_dmenu",
+  },
+  "group/timedate": {
+    "orientation": "horizontal",
+    "modules": [
+      "clock",
+      "clock#simpleclock"
+    ]
+  },
+  "custom/spotify": {
+    "format": "  {}",
+    "return-type": "json",
+    "on-click": "playerctl -p spotify play-pause",
+    "on-click-right": "spotifatius toggle-liked",
+    "on-click-middle": "playerctl -p spotify next",
+    "exec": "spotifatius monitor",
+  },
+  "mpris": {
+    "player": "spotify",
+    "dynamic-order": ["artist", "title"],
+    "format": "{player_icon} {dynamic}",
+    "format-paused": "{status_icon} <i>{dynamic}</i>",
+    "status-icons": {
+      "paused": "",
+    },
+    "player-icons": {
+      "default": "",
+    },
+  },
+  "hyprland/workspaces": {
+    "on-click": "activate",
+    "format": "{id}",
+    "all-outputs": true,
+    "disable-scroll": false,
+    "active-only": false,
+  },
+  "hyprland/window": {
+    "format": "{title}",
+  },
+  "tray": {
+    "icon-size": 10,
+    "show-passive-items": true,
+    "spacing": 10,
+  },
+  "clock#simpleclock": {
+    "tooltip": false,
+    //"format": "{:%H:%M}",
+    "format": "{:%H:%M} ",
+  },
+  "clock": {
+    "format": "{:L%d.%m.%Y}",
+    "calendar": {
+      "format": {
+        "days": "<span weight='normal'>{}</span>",
+        "months": "<span color='#cdd6f4'><b>{}</b></span>",
+        "today": "<span color='#f38ba8' weight='700'><u>{}</u></span>",
+        "weekdays": "<span color='#f9e2af'><b>{}</b></span>",
+        "weeks": "<span color='#a6e3a1'><b>W{}</b></span>",
+      },
+      "mode": "month",
+      "mode-mon-col": 1,
+      "on-scroll": 1,
+    },    
+    //"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    "on-click": "QCalendar"
+    //"tooltip-format": "<span color='#eeeeee' font='Lexend 16'><tt><small>{calendar}</small></tt></span>",
+  },
+  "group/hardware": {
+    "orientation": "horizontal",
+    "modules": [
+      "battery",
+      "cpu", 
+      "memory",
+    ]
+  },
+  "cpu": {
+    "format": " {usage}%",
+    "tooltip": true,
+    "interval": 1,
+  },
+  "memory": {
+    "format": " {used:0.1f}GB",
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "  ",
+    "format-icons": {
+      "headphone": "",
+      "default": [" ", " ", " "],
+    },
+    "on-click": "pavucontrol",
+    "on-click": "pavucontrol"
+  },
+  "custom/sep": {
+    "format": "|",
+    "tooltip": false,
+  },
+  "battery": {
+    "states": {
+      "good": 95,
+      "warning": 30,
+      "critical": 15
+    },
+    //"format": "{icon} {capacity}%",
+    //"format-full": "{icon} {capacity}%",
+    //"format-plugged": " {capacity}% <span font='Font Awesome 5 Free'>\uf0e7</span> ",
+    //"format-alt": "{icon} {capacity}%",
+    //"tooltip-format": "{capacity}%, about {time} left",
+    //"format-icons": ["", "", "", ""]
+    "format": "{icon}{capacity}%",
+    "format-full": "{icon}{capacity}%",
+    "format-plugged": "<span font='Font Awesome 5 Free'>\uf0e7</span> ",
+    "format-alt": "{icon}",
+    "tooltip-format": "{capacity}%",
+    "format-icons": [" ", " ", " ", " "]
+  },
+  "custom/power": {
+    "tooltip": false,
+    "on-click": "~/.config/waybar/scripts/power-menu.sh",
+    "format": "⏻ ",
+  },
+  "custom/notification": {
+    "escape": true,
+    "exec": "swaync-client -swb",
+    "exec-if": "which swaync-client",
+    "format": "{icon}",
+    "format-icons": {
+      "none": "󰅺 ",
+      "notification": "󰡟 ",
+      "dnd-none": "󰂛 ",
+      "dnd-notification": "󰂛 "
+    },
+    "on-click": "sleep 0.1 && swaync-client -t -sw",
+    "return-type": "json",
+    "tooltip": false,
+  },
+  "hyprland/language": {
+    "format": "{}",
+    "format-en": "us ",
+    "format-ru": "ru "
+  }
+}

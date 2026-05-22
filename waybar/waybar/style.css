@@ -1,0 +1,149 @@
+* {
+  min-height: 0;
+  min-width: 0;
+  font-family: Lexend, "JetBrainsMono NFP";
+  font-size: 13px;
+  font-weight: 600;
+}
+
+window#waybar {
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  /* background-color: #1e1e2e; */
+  /* background-color: #181825; */
+  /* background-color: #11111b; */
+  border-radius: 0px;
+  /* padding: 0.5rem 0.65rem; */
+  /* margin: 0.4rem 0.25rem; */
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#workspaces button {
+  padding: 0.0rem 0.65rem;
+  margin: 0.1rem 0.25rem;
+  border-radius: 20px;
+  /* background-color: #181825; */
+  /* background-color: #1e1e2e; */
+  background-color : rgba(255, 255, 255, 0.1);
+  color: #cdd6f4;
+}
+
+#workspaces button:hover {
+  color: #1e1e2e;
+  background-color: #cdd6f4;
+}
+
+#workspaces button.active {
+  background-color: #1e1e2e;
+  color: #89b4fa;
+}
+
+#workspaces button.urgent {
+  background-color: #1e1e2e;
+  color: #f38ba8;
+}
+
+#clock,
+#pulseaudio,
+#custom-logo,
+#custom-power,
+#custom-spotify,
+#custom-notification,
+#hardware,
+#battery,
+#network,
+#cpu,
+#tray,
+#memory,
+#timedate,
+#window,
+#pulseaudio,
+#custom-telegram,
+#language,
+#mpris {
+  padding: 0.0rem 0.0rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 20px;
+  color: #ffffff;
+  /*background-color: #181825;*/
+  /* background-color: #1e1e2e; */
+  /* background-color : rgba(255, 255, 255, 0.1); */
+}
+
+#mpris.playing {
+  color: #ffffff;
+}
+
+#mpris.paused {
+  color: #ffffff;
+}
+
+#custom-sep {
+  padding: 0px;
+  color: #585b70;
+}
+
+#custom-arch {
+    color: #1793d1; /* Тот самый синий Arch Linux */
+    color: #ffffff; /* Тот самый синий Arch Linux */
+    font-size: 20px; /* Размер иконки */
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+#hardware {
+/*  color : rgba(255, 255, 255, 1);
+  background-color : rgba(255, 255, 255, 0.1); */
+}
+
+#battery {
+/*  color : rgba(255, 255, 255, 1);
+  background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#cpu {
+/*  background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#memory {
+/* background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#clock {
+/*  background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#clock.simpleclock {
+/*  background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#window {
+  /*background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#pulseaudio {
+  /*background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#pulseaudio.muted {
+  background-color : rgba(255, 255, 255, 0.1);
+}
+
+#custom-logo {
+  background-color : rgba(255, 255, 255, 0.1);
+}
+
+#tray {
+  /*background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+#custom-power {
+  /* background-color : rgba(255, 255, 255, 0.1);*/
+}
+
+tooltip {
+  background-color: #181825;
+  border: 0px solid #89b4fa;
+}
