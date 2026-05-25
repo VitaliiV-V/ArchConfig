@@ -65,6 +65,9 @@ window#waybar {
 #window,
 #custom-telegram,
 #language,
+#mpris.playing,
+#mpris.paused,
+#custom-arch,
 #mpris {
   padding: 0.0rem 0.0rem;
   margin: 0.4rem 0.25rem;
@@ -81,7 +84,6 @@ window#waybar {
   padding-top: 4px;
   padding-bottom: 4px;
   background-color: rgba(40, 40, 40, 0.5);
-  color: #ffffff;
 }
 
 #mpris.paused {
@@ -90,7 +92,6 @@ window#waybar {
   padding-top: 4px;
   padding-bottom: 4px;
   background-color: rgba(40, 40, 40, 0.5);
-  color: #ffffff;
 }
 
 #custom-sep {
@@ -99,8 +100,6 @@ window#waybar {
 }
 
 #custom-arch {
-    color: #1793d1; /* Тот самый синий Arch Linux */
-    color: #ffffff; /* Тот самый синий Arch Linux */
     font-size: 20px; /* Размер иконки */
 }
 
