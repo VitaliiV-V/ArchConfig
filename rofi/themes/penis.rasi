@@ -18,11 +18,13 @@
 }
 
 window {
-    background-color:   @bg0;
-    width: 640;
-    height: 450;
+    background-color: #101626cc;
+    width: 540;
+    height: 350;
     location:       center;
-    border-radius:  8;
+    border: 1;
+    border-color:  #31466C;
+    border-radius:  14;
 }
 
 inputbar {

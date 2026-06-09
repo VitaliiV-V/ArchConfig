@@ -18,7 +18,11 @@ window#waybar {
   background-color: rgba(0, 0, 0, 0.0);
 }
 
-/*#datatime {
+#custom-active-window {
+  font-size: 14px;
+}
+
+/*#datetime {
   background-color: rgba(0, 0, 0, 1.0);
   border-radius: 0 0 12px 12px;
   padding: 0 10px;
@@ -30,7 +34,7 @@ window#waybar {
   border-radius: 20px;
   /* background-color: #181825; */
   /* background-color: #1e1e2e; */
-  background-color : rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.1);
   color: #cdd6f4;
 }
 
@@ -68,6 +72,7 @@ window#waybar {
 #mpris.playing,
 #mpris.paused,
 #custom-arch,
+#bluetooth,
 #mpris {
   padding: 0.0rem 0.0rem;
   margin: 0.4rem 0.25rem;
@@ -100,7 +105,8 @@ window#waybar {
 }
 
 #custom-arch {
-    font-size: 20px; /* Размер иконки */
+  font-size: 20px;
+  /* Размер иконки */
 }
 
 window#waybar.empty #window {
@@ -108,29 +114,29 @@ window#waybar.empty #window {
 }
 
 #hardware {
-/*  color : rgba(255, 255, 255, 1);
+  /*  color : rgba(255, 255, 255, 1);
   background-color : rgba(255, 255, 255, 0.1); */
 }
 
 #battery {
-/*  color : rgba(255, 255, 255, 1);
+  /*  color : rgba(255, 255, 255, 1);
   background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #cpu {
-/*  background-color : rgba(255, 255, 255, 0.1);*/
+  /*  background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #memory {
-/* background-color : rgba(255, 255, 255, 0.1);*/
+  /* background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #clock {
-/*  background-color : rgba(255, 255, 255, 0.1);*/
+  /*  background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #clock.simpleclock {
-/*  background-color : rgba(255, 255, 255, 0.1);*/
+  /*  background-color : rgba(255, 255, 255, 0.1);*/
 }
 
 #window {
@@ -146,7 +152,7 @@ window#waybar.empty #window {
 }
 
 #custom-logo {
-  background-color : rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.1);
 }
 
 #tray {

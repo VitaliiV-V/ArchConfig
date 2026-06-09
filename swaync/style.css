@@ -2,11 +2,12 @@
 .notification,
 .notification-row,
 .notification-background {
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: #101626cc;
     font-family: Lexend, "JetBrainsMono NFP";
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-
+	border-width:1px;
+	border-color: #101626cc;
     border-radius: 14px;
 
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
