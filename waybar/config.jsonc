@@ -67,7 +67,7 @@
     "tooltip": false,
     "format-wifi": " ",
     "format-ethernet": "󰈀 ",
-    "format-disconnected": "󰈂",
+    "format-disconnected": "󰈂 ",
     "interval": 5,
     "on-click": "networkmanager_dmenu"
   },
@@ -195,23 +195,12 @@
       "warning": 30,
       "critical": 15
     },
-    //"format": "{icon} {capacity}%",
-    //"format-full": "{icon} {capacity}%",
-    //"format-plugged": " {capacity}% <span font='Font Awesome 5 Free'>\uf0e7</span> ",
-    //"format-alt": "{icon} {capacity}%",
-    //"tooltip-format": "{capacity}%, about {time} left",
-    //"format-icons": ["", "", "", ""]
-    "format": "<b>{icon}{capacity}%",
-    "format-full": "{icon}",
-    "format-plugged": "<span font='Font Awesome 5 Free'>\uf0e7</span> ",
-    "format-alt": "{icon}",
-    "tooltip-format": "{capacity}%",
-    "format-icons": [
-      " ",
-      " ",
-      " ",
-      " "
-    ]
+    "format": "{icon} {capacity}%",
+    "format-full": "{icon} {capacity}%",
+    "format-plugged": "{capacity}% <span font='Font Awesome 5 Free'>\uf0e7</span> ",
+    "format-alt": "{icon} {capacity}%",
+    "tooltip-format": "{capacity}%, about {time} left",
+    "format-icons": ["", "", "", ""]
   },
   "custom/power": {
     "tooltip": false,
@@ -241,7 +230,7 @@
   },
   "hyprland/language": {
     "format": "<b>{}</b>",
-    "format-en": "us ",
-    "format-ru": "ru "
+    "format-en": " A ",
+    "format-ru": "РУ "
   }
 }

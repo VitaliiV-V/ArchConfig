@@ -5,7 +5,7 @@
     bg1:    #7E7E7E00;
     bg2:    #FFFFFFAA;
 
-    fg0:    #FFFFFF;
+    fg0:    #C9D1C5;
     fg1:    #FFFFFF;
     fg2:    #00000080;
 
@@ -18,12 +18,12 @@
 }
 
 window {
-    background-color: #101626cc;
+    background-color: #07080CEE;
     width: 540;
     height: 350;
     location:      center;
     border: 1;
-    border-color:  #31466C;
+    border-color:  #232724;
     border-radius:  14;
 }
 

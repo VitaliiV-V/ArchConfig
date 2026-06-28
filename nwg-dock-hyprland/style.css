@@ -1,0 +1,55 @@
+window {
+    background: transparent;
+}
+
+#box {
+    background: rgba(70, 70, 70, 0.2); 
+    
+    border-radius: 12px; 
+    
+    border: 1px solid rgba(255, 255, 255, 0.25); 
+    
+    padding: 2px;
+    
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+#active {
+	border-bottom: solid 1px;
+	border-color: rgba(255, 255, 255, 0.5)
+}
+
+
+/* button, image {
+    background: none;
+    border-style: none;
+    box-shadow: none;
+    color: #000000;
+}*/
+
+button {
+    padding: 3px;
+    margin: 0px;
+    margin-left: 4px;
+    margin-right: 4px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(0, 0, 0, 0.9);
+
+    transition: all 120ms ease;
+}
+
+button:hover {
+    margin-left: 8px;
+    margin-right: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+
+button:focus {
+	box-shadow: none
+}
+
