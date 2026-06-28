@@ -21,6 +21,7 @@ window#waybar {
 
 #custom-active-window {
   font-size: 14px;
+  color: #ffffff;
 }
 
 /*#datetime {
@@ -73,7 +74,7 @@ window#waybar {
 #mpris.playing,
 #mpris.paused,
 #custom-arch,
-#bluetooth,
+#custom-bluetooth,
 #mpris {
   padding: 0.0rem 0.0rem;
   margin: 0.4rem 0.25rem;
@@ -84,6 +85,9 @@ window#waybar {
   /* background-color : rgba(255, 255, 255, 0.1); */
 }
 
+#window {
+ color: #ffffff;
+}
 #mpris.playing {
   padding-left: 10px;
   padding-right: 10px;

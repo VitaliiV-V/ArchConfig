@@ -1,0 +1,61 @@
+general {
+    no_fade_in = false
+    grace = 0
+    disable_loading = false
+}
+
+label {
+    text = cmd[update:1000] echo "$(date +'%H:%M')"
+    color = rgba(255, 255, 255, 0.7)
+    font_size = 100
+    font_family =  JetBrainsMono Nerd Font Bold
+    position = 0, 330
+    halign = center
+    valign = center
+}
+
+label {
+    text = cmd[update:60000] echo "$(date +'%d.%m.%Y')"
+    color = rgba(255,255,255,0.7)
+    font_size = 24
+    font_family =  JetBrainsMono Nerd Font Bold
+    position = 0, 420
+    halign = center
+    valign = center
+}
+
+background {
+    monitor =
+    path = ~/Wallpapers/tg_image_593517570.png
+    color = rgba(25, 20, 20, 0.1)
+    blur_passes = 0 # 0 — просто картинка, 1-4 — размытие
+}
+
+input-field {
+    monitor =
+    size = 50, 50
+    outline_thickness = 1
+    dots_size = 0.33
+    dots_spacing = 0.15
+    dots_center = true
+    outer_color = rgb(128,128,128)
+    inner_color = rgba(255, 255, 255, 0.5)
+    font_color = rgb(10, 10, 10)
+    fade_on_empty = false
+    placeholder_text = <i></i>
+    hide_input = true
+    position = 0, -380
+    halign = center
+    valign = center
+}
+
+label {
+    text = cmd[update:1000] whoami
+    color = rgba(255, 255, 255, 0.5)
+    font_size = 16
+    font_family = JetBrains Mono
+    position = 0, -435
+    halign = center
+    valign = center
+}
+	

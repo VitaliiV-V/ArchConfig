@@ -1,9 +1,9 @@
 * {
 	font: "Montserrat 12";
 	
-    bg0:    #00000080;
+    bg0:    #000000ee;
     bg1:    #7E7E7E00;
-    bg2:    #FFFFFFAA;
+    bg2:    #FFFFFF22;
 
     fg0:    #C9D1C5;
     fg1:    #FFFFFF;
@@ -18,9 +18,9 @@
 }
 
 window {
-    background-color: #07080CEE;
-    width: 540;
-    height: 350;
+    background-color: @bg0;
+    width: 740;
+    height: 480;
     location:      center;
     border: 1;
     border-color:  #232724;
@@ -47,8 +47,8 @@ icon-search, entry, element-icon, element-text {
 entry {
     font:   inherit;
 
-    placeholder         : "...";
-    placeholder-color   : @fg2;
+    placeholder         : "...z";
+    placeholder-color   : @bg2;
 }
 
 message {
