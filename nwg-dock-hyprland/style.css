@@ -15,37 +15,41 @@ window {
     margin-bottom: 2px;
 }
 
-#active {
-	border-bottom: solid 1px;
-	border-color: rgba(255, 255, 255, 0.5)
-}
+/*#active {
+	border-bottom: solid 0px;
+	border-color: rgba(255, 255, 255, 0.0)
+}*/
 
 
-/* button, image {
+button, image {
     background: none;
     border-style: none;
     box-shadow: none;
     color: #000000;
-}*/
+}
 
 button {
-    padding: 3px;
+    padding: 0px;
     margin: 0px;
+    margin-top: 4px;
+    margin-bottom: 0px;
     margin-left: 4px;
     margin-right: 4px;
-    border-radius: 12px;
-
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background: rgba(0, 0, 0, 0.9);
+    border-radius: 10px;
+	
+    border: 1px solid rgba(255, 255, 255, 0.0);
+    background: rgba(0, 0, 0, 0.0);
 
     transition: all 120ms ease;
 }
 
 button:hover {
-    margin-left: 8px;
-    margin-right: 8px;
-    background: rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    margin-left: 9px;
+    margin-right: 9px;
+    margin-top: 0px;
+    margin-bottom: 4px;
+    background: rgba(0, 0, 0, 0.0);
+    border: 1px solid rgba(255, 255, 255, 0.0);
 }
 
 

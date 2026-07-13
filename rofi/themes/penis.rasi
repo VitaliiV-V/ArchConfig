@@ -47,7 +47,7 @@ icon-search, entry, element-icon, element-text {
 entry {
     font:   inherit;
 
-    placeholder         : "...z";
+    placeholder         : "...";
     placeholder-color   : @bg2;
 }
 

@@ -56,7 +56,7 @@
   },
   "custom/arch": {
     "format": " ",
-    "on-click": "rofi -show drun -show-icons -theme ~/.config/rofi/themes/theme.rasi"
+    "on-click": "nwg-drawer"
   },
   "custom/bluetooth": {
     "format": "<b> </b>",
