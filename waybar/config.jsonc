@@ -1,8 +1,11 @@
 {
-  "margin-top": 2,
+  "margin-top": 0,
+  "padding-top": 2,
+  "padding-left" : 10,
+  "padding-right" :10,
   "margin-bottom": 0,
-  "margin-left": 10,
-  "margin-right": 10,
+  "margin-left": 0,
+  "margin-right": 0,
   "layer": "bottom",
   "position": "top",
   "height": 10,
@@ -15,6 +18,7 @@
   "modules-left": [
     "custom/arch",
     "custom/active-window"
+    //"hyprland/workspaces"
   ],
   "custom/active-window": {
     "exec": "~/.config/waybar/scripts/active-window.sh",
@@ -33,7 +37,7 @@
   "modules-right": [
     //    "cpu",
     //    "memory",
-    "mpris",
+    // "mpris",
     "hyprland/language",
     "battery",
     "network",
